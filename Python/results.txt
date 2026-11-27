@@ -1,0 +1,35 @@
+== paper format Q2.62 for l10 (real key) ==
+n=512 key#0 l10 Q2.62: max|l10|=14.64  max|FFT(f,g,F,G)|=1888  l10 words out of range=231  sigma' in [1.295,1.726]
+   signatures verified by the Falcon verifier: 0/10 (no signature in 40 attempts: 10), datapath ovf flag raised: 0, attempts/sig 0.00, iters/sample 0.000
+== Q6.58 for l10 ==
+n=16 key#0 l10 Q6.58: max|l10|=1.27  max|FFT(f,g,F,G)|=165  l10 words out of range=0  sigma' in [1.225,1.629]
+   signatures verified by the Falcon verifier: 100/100 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.22, iters/sample 1.751
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.892  max 1.208 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^15.05 (Q22.42 limit 2^21);  1s
+n=64 key#0 l10 Q6.58: max|l10|=4.19  max|FFT(f,g,F,G)|=499  l10 words out of range=0  sigma' in [1.252,1.670]
+   signatures verified by the Falcon verifier: 100/100 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.05, iters/sample 1.741
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.980  max 1.208 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^16.21 (Q22.42 limit 2^21);  1s
+n=128 key#0 l10 Q6.58: max|l10|=7.71  max|FFT(f,g,F,G)|=757  l10 words out of range=0  sigma' in [1.253,1.707]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.747
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.964  max 1.126 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^16.70 (Q22.42 limit 2^21);  1s
+n=512 key#0 l10 Q6.58: max|l10|=14.64  max|FFT(f,g,F,G)|=1888  l10 words out of range=0  sigma' in [1.295,1.726]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.738
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.983  max 1.063 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^17.88 (Q22.42 limit 2^21);  5s
+n=512 key#1 l10 Q6.58: max|l10|=15.51  max|FFT(f,g,F,G)|=1912  l10 words out of range=0  sigma' in [1.293,1.729]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.738
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.990  max 1.074 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^17.88 (Q22.42 limit 2^21);  3s
+n=512 key#2 l10 Q6.58: max|l10|=14.82  max|FFT(f,g,F,G)|=2672  l10 words out of range=0  sigma' in [1.288,1.736]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.735
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.983  max 1.069 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^17.88 (Q22.42 limit 2^21);  3s
+n=512 key#3 l10 Q6.58: max|l10|=18.05  max|FFT(f,g,F,G)|=2025  l10 words out of range=0  sigma' in [1.285,1.739]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.738
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.988  max 1.087 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^17.88 (Q22.42 limit 2^21);  3s
+n=512 key#4 l10 Q6.58: max|l10|=15.79  max|FFT(f,g,F,G)|=2182  l10 words out of range=0  sigma' in [1.283,1.742]
+   signatures verified by the Falcon verifier: 50/50 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.740
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.982  max 1.068 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^17.88 (Q22.42 limit 2^21);  3s
+n=1024 key#0 l10 Q6.58: max|l10|=24.14  max|FFT(f,g,F,G)|=3042  l10 words out of range=0  sigma' in [1.299,1.776]
+   signatures verified by the Falcon verifier: 20/20 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.737
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.997  max 1.067 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^18.31 (Q22.42 limit 2^21);  13s
+n=1024 key#1 l10 Q6.58: max|l10|=21.28  max|FFT(f,g,F,G)|=3467  l10 words out of range=0  sigma' in [1.305,1.768]
+   signatures verified by the Falcon verifier: 20/20 (no signature in 40 attempts: 0), datapath ovf flag raised: 0, attempts/sig 1.00, iters/sample 1.735
+   ||(s1,s2)||^2/(2n sigma_sig^2): mean 0.998  max 1.040 (bound beta^2/(2n sigma^2)=1.210);  max|FFT(c-6144)|=2^18.31 (Q22.42 limit 2^21);  22s
+float64 ffSampling vs fixed-point model on the real tree (n=512, same random words): identical integer vectors on 20/20 targets
